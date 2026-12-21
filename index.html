@@ -4,11 +4,34 @@
     <title>practice</title>
     <style>
       body {
-         Background: #0A2540;
-         Card: #153B5B;
-         Gold: #D4AF37;
-         Text: #F5F7FA;
-         Hover: #247BA0;
+         
+:root {
+  --background: #0A2540;
+  --card: #153B5B;
+  --gold: #D4AF37;
+  --text: #F5F7FA;
+  --hover: #247BA0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+  color: var(--gold);
+}
+
+img {
+  border: 3px solid var(--gold);
+  border-radius: 15px;
+}
+
+img:hover {
+  border-color: var(--hover);
+}
+
       }
       </style>
     <link rel="shortcut icon" href="00DD887E-2876-4196-B655-7C15E8F65E73.png" type="image/x-icon">
